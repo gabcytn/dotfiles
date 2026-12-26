@@ -1,14 +1,14 @@
-theme=Gruvbox Dark Hard
+theme=Kanagawa Wave
 
-window-height=30
+window-height=24
 
-window-width=110
+window-width=105
 
-# title="Mac OS X Terminal"
+title="Ghostty"
 
-window-title-font-family="MonoLisa Variable"
+window-title-font-family="JetBrainsMono Nerd Font"
 
-font-family="MonoLisa Variable"
+font-family="JetBrainsMono Nerd Font"
 
 font-size=10
 
@@ -26,13 +26,13 @@ mouse-scroll-multiplier = 0.5
 
 macos-titlebar-style = tabs
 
-background-opacity = 0.90
+background-opacity = 0.9
 
-background-blur-radius = 20
+background-blur = true
 
-selection-invert-fg-bg = true
+# selection-invert-fg-bg = true
 
-bold-is-bright = true
+# bold-is-bright = true
 
 minimum-contrast = 2
 
