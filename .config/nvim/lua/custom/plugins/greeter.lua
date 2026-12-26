@@ -17,13 +17,13 @@ dashboard.section.header.val = {
 
 -- Menu buttons
 dashboard.section.buttons.val = {
-  dashboard.button('f', '  Find file',       ':Telescope find_files <CR>'),
-  dashboard.button('n', '  New file',        ':enew <CR>'),
-  dashboard.button('r', '  Recent files',    ':Telescope oldfiles <CR>'),
-  dashboard.button('g', '  Find word',       ':Telescope live_grep <CR>'),
-  dashboard.button('c', '  Config',          ':e $MYVIMRC <CR>'),
-  dashboard.button('s', '  Restore session', ':lua require("persistence").load() <CR>'),
-  dashboard.button('q', '  Quit',            ':qa <CR>'),
+  dashboard.button('f', '   Find file',       ':Telescope find_files <CR>'),
+  dashboard.button('n', '   New file',        ':enew <CR>'),
+  dashboard.button('r', '   Recent files',    ':Telescope oldfiles <CR>'),
+  dashboard.button('g', '   Find word',       ':Telescope live_grep <CR>'),
+  dashboard.button('c', '   Config',          ':e $MYVIMRC <CR>'),
+  dashboard.button('s', '   Restore session', ':lua require("persistence").load() <CR>'),
+  dashboard.button('q', '   Quit',            ':qa <CR>'),
 }
 
 -- Footer with plugin count + startup time
